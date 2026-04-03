@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=LumosBacklight
+Comment=Desktop controller for Arduino Nano LED backlight
+Exec=/usr/bin/lumosbacklight
+Icon=lumosbacklight
+Terminal=false
+Categories=Utility;Settings;
+StartupNotify=true

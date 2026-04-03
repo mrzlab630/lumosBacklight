@@ -1,0 +1,14 @@
+.build/
+dist/
+target/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.deb
+.DS_Store
+*.swp
+*.swo
+
+# Arduino build output
+firmware/**/build/
